@@ -68,26 +68,26 @@ GEM
     rackup (2.3.1)
       rack (>= 3)
     rake (13.4.2)
-    sass-embedded (2.1.0)
+    sass-embedded (2.2.0)
       google-protobuf (~> 4.31)
       rake (~> 13.3)
-    sass-embedded (2.1.0-aarch64-linux-android)
+    sass-embedded (2.2.0-aarch64-linux-android)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-arm-linux-androideabi)
+    sass-embedded (2.2.0-arm-linux-androideabi)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-arm-linux-gnueabihf)
+    sass-embedded (2.2.0-arm-linux-gnueabihf)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-arm-linux-musleabihf)
+    sass-embedded (2.2.0-arm-linux-musleabihf)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-riscv64-linux-android)
+    sass-embedded (2.2.0-riscv64-linux-android)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-riscv64-linux-gnu)
+    sass-embedded (2.2.0-riscv64-linux-gnu)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-riscv64-linux-musl)
+    sass-embedded (2.2.0-riscv64-linux-musl)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-x86_64-linux-android)
+    sass-embedded (2.2.0-x86_64-linux-android)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-x86_64-linux-gnu)
+    sass-embedded (2.2.0-x86_64-linux-gnu)
       google-protobuf (~> 4.31)
     securerandom (0.4.1)
     sinatra (4.2.2)
@@ -142,7 +142,7 @@ DEPENDENCIES
   puma (~> 8.2)
   rackup (~> 2.3)
   rake (~> 13.4)
-  sass-embedded (~> 2.1)
+  sass-embedded (~> 2.2)
   sinatra (~> 4.2)
   sinatra-activerecord (~> 2.0)
   sinatra-contrib
@@ -184,16 +184,16 @@ CHECKSUMS
   rack-session (2.1.2) sha256=595434f8c0c3473ae7d7ac56ecda6cc6dfd9d37c0b2b5255330aa1576967ffe8
   rackup (2.3.1) sha256=6c79c26753778e90983761d677a48937ee3192b3ffef6bc963c0950f94688868
   rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
-  sass-embedded (2.1.0) sha256=5bb60b8eda9a23c9db535d10737626f389e1c23134ee398a47fbb379b37bac77
-  sass-embedded (2.1.0-aarch64-linux-android) sha256=38c4703a435a7ea1b1a603b84e9662c130227cf9c9881b949f637e977627092c
-  sass-embedded (2.1.0-arm-linux-androideabi) sha256=3626453cf70f7d7c7f547547da940688b241fab62d85eebac5988f2718c6f8ad
-  sass-embedded (2.1.0-arm-linux-gnueabihf) sha256=68b89452d9399c9ac519727fb1eefab2640d30028c3ae1abb30b5fe68428ff28
-  sass-embedded (2.1.0-arm-linux-musleabihf) sha256=d913841661ee1e224a70899a144d826731aaca152df078eea62f4a99a28b874a
-  sass-embedded (2.1.0-riscv64-linux-android) sha256=82b59330d5bf39c940499ee1316e81031eccc5106c0636cbc37a9953637072b5
-  sass-embedded (2.1.0-riscv64-linux-gnu) sha256=6eacb8f95e87f122af7018f8c81ee89d8dda7631f46f277c41c69ccc3ecc76b2
-  sass-embedded (2.1.0-riscv64-linux-musl) sha256=6ba2f3cc8e1c2a1172befdd7caf29631cd93229c9530f5e27c8913d11c9490c8
-  sass-embedded (2.1.0-x86_64-linux-android) sha256=3aaa733c88b9f56a1af71e1eb5f47c6e3136dfaa77256c9a8c0ec592e2508268
-  sass-embedded (2.1.0-x86_64-linux-gnu) sha256=deb57aa6a4fe554896d3e3bba14490efbd78e13731376142a146fa05867fc1db
+  sass-embedded (2.2.0) sha256=01e79e84433128bfa9c2c5625f2cc4bd633c0a43d584b85920f6f987e9665ca7
+  sass-embedded (2.2.0-aarch64-linux-android) sha256=8347a0bbb3a5c5709226f62788489d0cb13dcfdb2d63c7e85070f6053d4e7211
+  sass-embedded (2.2.0-arm-linux-androideabi) sha256=e31d7553c020a99ee37f845c7700bd2426e41a997c4d450c796ea22985605db8
+  sass-embedded (2.2.0-arm-linux-gnueabihf) sha256=b2f956f06de3ef30fe9a7999734b0da40f2a5d212ee55d0266596b1def3a5ee2
+  sass-embedded (2.2.0-arm-linux-musleabihf) sha256=297eab7793dd55df2dd710f73a8290966feb83a7ee363b4590a56fc36ce3ca89
+  sass-embedded (2.2.0-riscv64-linux-android) sha256=aacb06bdd5c72e1ac9e598570f3e80d530c8a728df4242da2e76860f67115033
+  sass-embedded (2.2.0-riscv64-linux-gnu) sha256=a1c4ad54d70fef1422c490e4ec6084b06d13fb26adb706bfdcf1b0a072a3f73a
+  sass-embedded (2.2.0-riscv64-linux-musl) sha256=892f420cf6e62be3faa8e10f24835c77e5d34fc1ab5849ba1fe1ce9b4b042220
+  sass-embedded (2.2.0-x86_64-linux-android) sha256=46fd4048f41b96f940693d7199bafe98f950668ec6f0e508cdc9a2381d04d220
+  sass-embedded (2.2.0-x86_64-linux-gnu) sha256=980f15fd58c3cee1911345a343fae66d9f67a0a08e72abcb350e512db6509387
   securerandom (0.4.1) sha256=cc5193d414a4341b6e225f0cb4446aceca8e50d5e1888743fac16987638ea0b1
   sinatra (4.2.2) sha256=3a0e63c600eb65d7ad6fa0d597a9533f2870d1862cc63ab7b0f7f0ad449ad42f
   sinatra-activerecord (2.0.28) sha256=99f352c2dfa244d02b4f877efbe00135360b758390b8bb7bc2d4d91171c93811
