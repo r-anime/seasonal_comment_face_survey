@@ -24,7 +24,7 @@ GEM
     bigdecimal (4.1.4)
     concurrent-ruby (1.3.8)
     connection_pool (3.0.3)
-    csv (3.3.7)
+    csv (3.3.8)
     dotenv (3.2.0)
     drb (2.2.3)
     gon-sinatra (0.1.2)
@@ -39,7 +39,7 @@ GEM
       multi_xml (>= 0.5.2)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    json (3.3.1)
+    json (3.3.2)
     logger (1.7.0)
     mini_mime (1.1.5)
     mini_portile2 (2.8.9)
@@ -68,26 +68,26 @@ GEM
     rackup (2.3.1)
       rack (>= 3)
     rake (13.4.2)
-    sass-embedded (2.1.0)
+    sass-embedded (2.3.0)
       google-protobuf (~> 4.31)
       rake (~> 13.3)
-    sass-embedded (2.1.0-aarch64-linux-android)
+    sass-embedded (2.3.0-aarch64-linux-android)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-arm-linux-androideabi)
+    sass-embedded (2.3.0-arm-linux-androideabi)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-arm-linux-gnueabihf)
+    sass-embedded (2.3.0-arm-linux-gnueabihf)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-arm-linux-musleabihf)
+    sass-embedded (2.3.0-arm-linux-musleabihf)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-riscv64-linux-android)
+    sass-embedded (2.3.0-riscv64-linux-android)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-riscv64-linux-gnu)
+    sass-embedded (2.3.0-riscv64-linux-gnu)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-riscv64-linux-musl)
+    sass-embedded (2.3.0-riscv64-linux-musl)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-x86_64-linux-android)
+    sass-embedded (2.3.0-x86_64-linux-android)
       google-protobuf (~> 4.31)
-    sass-embedded (2.1.0-x86_64-linux-gnu)
+    sass-embedded (2.3.0-x86_64-linux-gnu)
       google-protobuf (~> 4.31)
     securerandom (0.4.1)
     sinatra (4.2.2)
@@ -142,7 +142,7 @@ DEPENDENCIES
   puma (~> 8.2)
   rackup (~> 2.3)
   rake (~> 13.4)
-  sass-embedded (~> 2.1)
+  sass-embedded (~> 2.3)
   sinatra (~> 4.2)
   sinatra-activerecord (~> 2.0)
   sinatra-contrib
@@ -157,7 +157,7 @@ CHECKSUMS
   bundler (4.1.0) sha256=d7b7a797b988e544a0677a9c6ed78146f2f63d05ae1af8bc7d9426cf88b46377
   concurrent-ruby (1.3.8) sha256=b2f1be836e968ccc78ccfce277ea79c72a88633f22306782c16ff23fb415d1e1
   connection_pool (3.0.3) sha256=e0f8ee3ee0039396753e06e8a2dde0ef028e40f7df29e97f57da7577c489cb5e
-  csv (3.3.7) sha256=15a3f16f6628da8664d455eb634e7f22031bcf53044923caf56975109e71b9f8
+  csv (3.3.8) sha256=1cac2923c8aace44c53f43953ab4ba38f347f4edccccec31c1e6036c09bf8a07
   dotenv (3.2.0) sha256=e375b83121ea7ca4ce20f214740076129ab8514cd81378161f11c03853fe619d
   drb (2.2.3) sha256=0b00d6fdb50995fe4a45dea13663493c841112e4068656854646f418fda13373
   gon-sinatra (0.1.2) sha256=0d1e58c72b17f6ac340df175dff59edd468bb4667e20070723d2947f8eae8268
@@ -165,7 +165,7 @@ CHECKSUMS
   google-protobuf (4.37.1-x86_64-linux-gnu) sha256=dbfec358670257ab0aa7f4455404e88b5253d592af8c84b8243161d7d420c1ea
   httparty (0.25.1) sha256=354f84b766f9a3e077d64fc8b61a71c88e7c8a890eac4178d30d3269458c1dc5
   i18n (1.15.2) sha256=00f9eb62412fe593b2a65a97daa75300d37abb8f7202ec748e94b6d46a9dd1b5
-  json (3.3.1) sha256=004ae4a1c1b110632839e176f9307b9fba95852ec92b27fbfe897e09db94ba04
+  json (3.3.2) sha256=c0bb984ea82012f44b89384d10769b0898030c1068acc5f1cd1b4f2d7ff17759
   logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
   mini_mime (1.1.5) sha256=8681b7e2e4215f2a159f9400b5816d85e9d8c6c6b491e96a12797e798f8bccef
   mini_portile2 (2.8.9) sha256=0cd7c7f824e010c072e33f68bc02d85a00aeb6fce05bb4819c03dfd3c140c289
@@ -184,16 +184,16 @@ CHECKSUMS
   rack-session (2.1.2) sha256=595434f8c0c3473ae7d7ac56ecda6cc6dfd9d37c0b2b5255330aa1576967ffe8
   rackup (2.3.1) sha256=6c79c26753778e90983761d677a48937ee3192b3ffef6bc963c0950f94688868
   rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
-  sass-embedded (2.1.0) sha256=5bb60b8eda9a23c9db535d10737626f389e1c23134ee398a47fbb379b37bac77
-  sass-embedded (2.1.0-aarch64-linux-android) sha256=38c4703a435a7ea1b1a603b84e9662c130227cf9c9881b949f637e977627092c
-  sass-embedded (2.1.0-arm-linux-androideabi) sha256=3626453cf70f7d7c7f547547da940688b241fab62d85eebac5988f2718c6f8ad
-  sass-embedded (2.1.0-arm-linux-gnueabihf) sha256=68b89452d9399c9ac519727fb1eefab2640d30028c3ae1abb30b5fe68428ff28
-  sass-embedded (2.1.0-arm-linux-musleabihf) sha256=d913841661ee1e224a70899a144d826731aaca152df078eea62f4a99a28b874a
-  sass-embedded (2.1.0-riscv64-linux-android) sha256=82b59330d5bf39c940499ee1316e81031eccc5106c0636cbc37a9953637072b5
-  sass-embedded (2.1.0-riscv64-linux-gnu) sha256=6eacb8f95e87f122af7018f8c81ee89d8dda7631f46f277c41c69ccc3ecc76b2
-  sass-embedded (2.1.0-riscv64-linux-musl) sha256=6ba2f3cc8e1c2a1172befdd7caf29631cd93229c9530f5e27c8913d11c9490c8
-  sass-embedded (2.1.0-x86_64-linux-android) sha256=3aaa733c88b9f56a1af71e1eb5f47c6e3136dfaa77256c9a8c0ec592e2508268
-  sass-embedded (2.1.0-x86_64-linux-gnu) sha256=deb57aa6a4fe554896d3e3bba14490efbd78e13731376142a146fa05867fc1db
+  sass-embedded (2.3.0) sha256=a65773a69a9345921ff939b7b6c22c53dfee9f3c74a8007260299aa6866b182c
+  sass-embedded (2.3.0-aarch64-linux-android) sha256=2709e505f0f2e840022c5652172e4a6dd89ef5bdd802baafcc29a759c13d42e2
+  sass-embedded (2.3.0-arm-linux-androideabi) sha256=a81c8e5b662f6ba010da83fc8d81a4d909acfdd7566594e5c9bb6255b842bb7e
+  sass-embedded (2.3.0-arm-linux-gnueabihf) sha256=f385cffbd86844dbd9c256cb1788d26ca66770853daef35bf92b836f5016d11b
+  sass-embedded (2.3.0-arm-linux-musleabihf) sha256=ccbe48eb13e83abe1630bdea1e7fcff57d3784b0ae9eea0672ff335c08d555c0
+  sass-embedded (2.3.0-riscv64-linux-android) sha256=c7c544ada64c07fa8d54f8b9ccb13f21507e87011982b698d9aba568d065ba8f
+  sass-embedded (2.3.0-riscv64-linux-gnu) sha256=eed21b3f21e51b4836d964c4ed5044feb283763131de6ffb5719535c18258a3c
+  sass-embedded (2.3.0-riscv64-linux-musl) sha256=5dcf863b7e0f0933df2f0a99afeaa6ee1dc83176c0c1076a04f214527f4c3c67
+  sass-embedded (2.3.0-x86_64-linux-android) sha256=4f66f30eafc5478c772ca70b56a182a3403083bad7f866ad629ddd7ca9aaa00f
+  sass-embedded (2.3.0-x86_64-linux-gnu) sha256=492511e6bec4367f214a821e39a26d545c9047b5dafb10dfa03adef533e76780
   securerandom (0.4.1) sha256=cc5193d414a4341b6e225f0cb4446aceca8e50d5e1888743fac16987638ea0b1
   sinatra (4.2.2) sha256=3a0e63c600eb65d7ad6fa0d597a9533f2870d1862cc63ab7b0f7f0ad449ad42f
   sinatra-activerecord (2.0.28) sha256=99f352c2dfa244d02b4f877efbe00135360b758390b8bb7bc2d4d91171c93811
