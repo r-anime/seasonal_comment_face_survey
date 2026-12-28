@@ -6,7 +6,7 @@ ruby "~> 4.0"
 
 gem "activerecord", "~> 8.1"
 gem "activesupport", "~> 8.1"
-gem "csv", "~> 3.3"
+gem "csv", "~> 3.4"
 gem 'json', '~> 3.3'
 gem "dotenv", "~> 3.2"
 gem "gon-sinatra", "~> 0.1.2"
@@ -17,7 +17,7 @@ gem "rake", "~> 13.4"
 gem "sass-embedded", "~> 2.3"
 gem "sinatra", "~> 4.2"
 gem "sinatra-activerecord", "~> 2.0"
-gem "sqlite3", "~> 2.10"
+gem "sqlite3", "~> 2.11"
 
 group :development do
   gem "sinatra-contrib"  # includes sinatra/reloader and more
