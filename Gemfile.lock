@@ -106,11 +106,11 @@ GEM
       rack-protection (= 4.2.2)
       sinatra (= 4.2.2)
       tilt (~> 2.0)
-    sqlite3 (2.11.0)
+    sqlite3 (2.12.0)
       mini_portile2 (~> 2.8.0)
-    sqlite3 (2.11.0-arm-linux-gnu)
-    sqlite3 (2.11.0-arm-linux-musl)
-    sqlite3 (2.11.0-x86_64-linux-gnu)
+    sqlite3 (2.12.0-arm-linux-gnu)
+    sqlite3 (2.12.0-arm-linux-musl)
+    sqlite3 (2.12.0-x86_64-linux-gnu)
     tilt (2.9.0)
     timeout (0.6.1)
     tzinfo (2.0.6)
@@ -146,7 +146,7 @@ DEPENDENCIES
   sinatra (~> 4.2)
   sinatra-activerecord (~> 2.0)
   sinatra-contrib
-  sqlite3 (~> 2.11)
+  sqlite3 (~> 2.12)
 
 CHECKSUMS
   activemodel (8.1.4.1) sha256=063caf105372fbc98b2d789e4be23de63ac5c043f7d9330f04e2caddb7012805
@@ -198,10 +198,10 @@ CHECKSUMS
   sinatra (4.2.2) sha256=3a0e63c600eb65d7ad6fa0d597a9533f2870d1862cc63ab7b0f7f0ad449ad42f
   sinatra-activerecord (2.0.28) sha256=99f352c2dfa244d02b4f877efbe00135360b758390b8bb7bc2d4d91171c93811
   sinatra-contrib (4.2.2) sha256=3d629cfb3647e363cfca6609d0dcde63aa45db664645fe947f0eeddb9cca1620
-  sqlite3 (2.11.0) sha256=2f573986b198efd55373261934ca2e0c13e2eae8703d6e751bd13b3f531f6047
-  sqlite3 (2.11.0-arm-linux-gnu) sha256=efcb466065fa2e1cce60a54945f5ce1c6fab4755fcc724aa5eaed5df3c437e9a
-  sqlite3 (2.11.0-arm-linux-musl) sha256=40e654816afcccfd72db6e03ed7a10993295a9f7981ff8e3e05ae71e1dc4cef3
-  sqlite3 (2.11.0-x86_64-linux-gnu) sha256=4f38857684e582f7c9c1558666b9edcf953c6ada7539c9d349bcc9605fd4755b
+  sqlite3 (2.12.0) sha256=7ab9cba9abd35ad1348d0c7f873041f2a7867c1f46dda295218556e75063207c
+  sqlite3 (2.12.0-arm-linux-gnu) sha256=8fe965e851e6b992b26b599df51be494a42011d6fe7386b8981702ed0e55eabf
+  sqlite3 (2.12.0-arm-linux-musl) sha256=2d38edc26b66223d0939c323953e4c085c68c0ff0efd9006b6dce516e8eb79ee
+  sqlite3 (2.12.0-x86_64-linux-gnu) sha256=95c728187866c98ac05ecf1883fac013a9804b6809bc89f34267a3425510515b
   tilt (2.9.0) sha256=da5735d0280bba96e9a91041bb14aee435ccad5c17b0fa519249ae543d9aa3a5
   timeout (0.6.1) sha256=78f57368a7e7bbadec56971f78a3f5ecbcfb59b7fcbb0a3ed6ddc08a5094accb
   tzinfo (2.0.6) sha256=8daf828cc77bcf7d63b0e3bdb6caa47e2272dcfaf4fbfe46f8c3a9df087a829b

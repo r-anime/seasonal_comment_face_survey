@@ -17,7 +17,7 @@ gem "rake", "~> 13.4"
 gem "sass-embedded", "~> 2.3"
 gem "sinatra", "~> 4.2"
 gem "sinatra-activerecord", "~> 2.0"
-gem "sqlite3", "~> 2.11"
+gem "sqlite3", "~> 2.12"
 
 group :development do
   gem "sinatra-contrib"  # includes sinatra/reloader and more
